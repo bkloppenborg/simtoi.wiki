@@ -36,3 +36,7 @@ Be careful when using this limb darkening law as the limits placed on the coeffi
 ## LDL - Logarithmic:
 
 \[ I(\mu) = 1 - a_1 (1 - \mu) - a_2 \mu \ln (\mu) \]
+
+## LDL - Square Root:
+
+\[ I(\mu) = 1 - a_1 (1 - \mu) - a_2 (1-\sqrt{\mu}) \]
