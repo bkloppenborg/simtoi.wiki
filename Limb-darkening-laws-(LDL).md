@@ -33,6 +33,6 @@ Be careful when using this limb darkening law as the limits placed on the coeffi
 
 \[ I(\mu) = 1 - a_1 (1 - \mu) - a_2 (1-\mu)^2 \]
 
-## Logarithmic:
+## LDL - Logarithmic:
 
 \[ I(\mu) = 1 - a_1 (1 - \mu) - a_2 \mu \ln (\mu) \]
