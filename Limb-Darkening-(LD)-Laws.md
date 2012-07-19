@@ -4,7 +4,15 @@ SIMTOI implements a series of limb darkening laws, they are identified as follow
 
 In SIMTOI all limb darkening laws are implemented through OpenGL shaders.  The shaders modify the transparency of the model by applying one of the limb darkening laws listed below.  In all cases, the geometric nature of limb darkening is enforced through \[\mu \], the dot product of the viewing direction, \[ \hat{z} \], and the surface normal vector, \[ \hat{n} \]:
 
-\[\mu = \hat{z} \cdot \hat{n} \]
+\[\mu = \hat{z} \cdot \hat{n} \].
+
+The dot product is computed in the vertex shader (i.e. *.vert) and stored in the `vec3 normal` variable which is passed on to the fragment shader (i.e. *.frag).  The fragment shaders compute the corresponding limb darkening, and modify the transparency of the current vertex:
+
+```
+    gl_FragColor = vec4(color.x, 0, 0, intensity * color.w);
+```
+
+All shaders have unique IDs for serialization to JSON objects.  The IDs are found in CGLShaderList.h.  To add a new shader, see the samples in the CGLShaderList::LoadShaders() function.
 
 ## None
 No limb darkening applied to the model.
@@ -23,8 +31,8 @@ Be careful when using this limb darkening law as the limits placed on the coeffi
 
 ## LDL - Quadratic 
 
-I(\mu) = 1 - a_1 (1 - \mu) - a_2 (1-\mu)^2
+\[ I(\mu) = 1 - a_1 (1 - \mu) - a_2 (1-\mu)^2 \]
 
 ## Logarithmic:
 
-I(\mu) = 1 - a_1 (1 - \mu) - a_2 \mu \ln (\mu)
+\[ I(\mu) = 1 - a_1 (1 - \mu) - a_2 \mu \ln (\mu) \]
