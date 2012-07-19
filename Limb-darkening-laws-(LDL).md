@@ -27,7 +27,7 @@ This implements the four-parameter limb darkening law according to [Claret (2000
 
 \[ I_{\lamba} (\mu, a_k) = 1 - \sum_{k=1}^{4} a_k (1 - \mu^{k/2}) \]
 
-Be careful when using this limb darkening law as the limits placed on the coefficients in SIMTOI do not guarantee flux is conserved.
+**Be careful when using this limb darkening law as the limits placed on the coefficients in SIMTOI do not guarantee flux conservation!**
 
 ## LDL - Quadratic 
 
