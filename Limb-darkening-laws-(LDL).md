@@ -6,7 +6,7 @@ In SIMTOI all limb darkening laws are implemented through OpenGL shaders.  The s
 
 \[\mu = \hat{z} \cdot \hat{n} \].
 
-The dot product is computed in the vertex shader (i.e. *.vert) and stored in the `vec3 normal` variable which is passed on to the fragment shader (i.e. *.frag).  The fragment shaders compute the corresponding limb darkening, and modify the transparency of the current vertex:
+The dot product is computed in the vertex shader (i.e. *.vert) and stored in the `vec3 normal` variable which is passed on to the fragment shader (i.e. *.frag).  The fragment shaders compute the corresponding limb darkening, and _scales_ the transparency of the current vertex:
 
 ```
     gl_FragColor = vec4(color.x, 0, 0, intensity * color.w);
