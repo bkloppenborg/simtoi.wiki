@@ -11,6 +11,7 @@ As SIMTOI uses OpenGL to render models, the shell from which SIMTOI is executed 
 * -e: int, Minimizer ID (see CMinimizer::MinimizerTypes)
 * -w: int, Model area width in pixels
 * -s: float, Model area scale
+* -c: (none), Close SIMTOI after minimization is complete.
 
 ## Example
 
