@@ -70,5 +70,5 @@ installed.
 
 ### Additional minimization engines
 
-By default `SIMTOI` ships with a few minimization engines built-in; however, additional 
+By default `SIMTOI` ships with a few minimization engines built-in; however, 
 SIMTOI has optional support for several minimization engines. Please see the [minimization engine](Minimization-Engines) page for additional installation instructions.
