@@ -20,10 +20,10 @@ Below are installation instructions for various operating systems:
 
 ## Apple
 
-Due to a bug in how QT initalizes OpenGL contexts, SIMTOI presently does not
-function on Apple machines.
-
-* [Developer instructions](Installation OS 10.9 Mavericks)
+Due to a bug in how QT4 initalizes OpenGL contexts, SIMTOI presently does not
+function on Apple machines. A [solution has been proposed](https://github.com/bkloppenborg/simtoi/issues/101); however, it has not
+yet been implemented. If you are interested in contributing, please
+see the [Developer instructions for OS 10.9](Installation OS 10.9 Mavericks)
 
 ## Ubuntu Linux
 
