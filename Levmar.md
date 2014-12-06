@@ -22,7 +22,23 @@ for further details.
 
 After loading the data and creating a suitable model, the user should
 select which parameters should be explored (by checking "Free") and
-then specify the minimum and maximum for each free parameter.
+then specify the minimum and maximum for each free parameter. 
 All of this may be done in either the GUI or in the [JSON save file](JSON-Save-File).
 Once this step has been completed it is advised that the user save the file
 and then begin the minimization process.
+
+Because the algorithm finds local solutions, it is suggested you choose 
+your parameter space wisely and inspect the resulting output to ensure 
+Levmar has converted on a valid solution.
+
+## Configuration options
+
+Levmar is a very powerful general minimization engine which we have found is
+particularly sensitive to topology in "chi-squared space." Because of this,
+we have altered the default configuration for Levmar to be better suited
+for the models and data sets we have encountered. Unfortunately, we have
+yet to expose any configuration options to the user in the GUI. If you find
+that you need to tweak the gradient decent step size or convergence detection
+criteria, please see the `CLevmar::run` function in `src/minimizers/CLevmar.cpp`
+and the documentation of the parameters on
+[the Levmar website](http://users.ics.forth.gr/~lourakis/levmar/index.html).
