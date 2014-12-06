@@ -9,11 +9,12 @@ The performance is dependent on several factors including hardware capabilities,
 the algorithms implemented in the underlying libraries, and some system-specific
 configuration options.
 
-*NOTE* If you find that the benchmark engine is reporting your throughput around
-30, 60, 120, or 240 iterations / second, check that your video card is not forced
-to sync to your monitor's refresh rate (frequently called "Sync to VBlank") by
-inspecting your video card configuration software (e.g. `amdcce` or `nvidia-settings` 
-on Linux).
+***NOTE*** If you find that the benchmark engine is reporting your throughput around
+or slightly below 30, 60, 120, or 240 iterations / second, check that your video 
+card is NOT forced to sync to your monitor's refresh rate.
+You can find this option in the configuration software for your video card (e.g.
+`amdcce` or `nvidia-settings`). It may be identified as "Sync to VBlank" or "Sync
+to refresh rate".
 
 ## Sample output
 
