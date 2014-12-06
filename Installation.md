@@ -27,5 +27,6 @@ function on Apple machines.
 
 ## Ubuntu Linux
 
+* [Ubuntu 14.10](Installation-Ubuntu-14.10)
 * [Ubuntu 14.04](Installation-Ubuntu-14.04)
 * [Ubuntu 12.04](Installation-Ubuntu-12.04)
