@@ -1,7 +1,7 @@
 
 ## Standard Engines
 
-Benchmark
+[Benchmark](Benchmark) - A non-minimizing engine to test SIMTOI's performance
 
 Gridsearch
 
