@@ -1,6 +1,6 @@
 [Home](Home)
 
-* [Getting Started](startup)
+* [Getting Started](Getting-Started)
     * [Installation](Installation)
     * [Examples](examples)
 * [Fine details](details)
