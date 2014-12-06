@@ -1,7 +1,17 @@
 [MultiNest](http://ccpforge.cse.rl.ac.uk/gf/project/multinest/) is a Bayesian
 Nested sampling minimization engine which calculates the evidence while
 intelligently exploring the parameter space, even in the presence of
-multiple modes and degeneracies. MultiNest is freely available for academic use, 
+multiple modes and degeneracies. 
+
+In addition to the 
+[standard output files](Minimization-Engines#standard-engine-output)
+MultiNest generates a series of files prefixed by `multinest` in the
+output directory. The content of these files is documented in the 
+MultiNest readme and other literature.
+
+## Licensing and use
+
+MultiNest is freely available for academic use, 
 but is subject to some 
 [licence restrictions](http://www.mrao.cam.ac.uk/~ff235/MultiNest_License.pdf).
 
@@ -23,4 +33,6 @@ SIMTOI includes optional support for MultiNest. In order to enable MultiNest, do
 
 ## Configuration options
 
-SIMTOI does not directly expose any configuration options for MultiNest. If you wish to change any of the parameters see the `CMultiNest::run()` function in `simtoi/src/minimizers/CMultiNest.cpp`
+SIMTOI does not directly expose any configuration options for MultiNest.
+In most circumstances, the default values we have selected should be adequate;
+however, if you wish to change any of the parameters see the `CMultiNest::run()` function in `simtoi/src/minimizers/CMultiNest.cpp`
