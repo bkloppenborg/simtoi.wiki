@@ -5,6 +5,19 @@ from source. Below we have a few documents which can help you get
 therefore the instructions for `liboi` have been merged with the
 `SIMTOI` instructions.
 
+## Requirements
+
+* A compiler with C++11 support (e.g. gcc/g++ v4.6.3 or later)
+* A graphics card with OpenCL 1.1 (or later)
+* OpenGL Mathematics Library (glm)
+* cmake 2.8 or higher
+* git
+* LAPACK and BLAS libraries
+* QT4 library
+* cfitsio and ccfits libraries for FITS and OIFITS handling
+
+Below are installation instructions for various operating systems:
+
 ## Apple
 
 Due to a bug in how QT initalizes OpenGL contexts, SIMTOI presently does not
