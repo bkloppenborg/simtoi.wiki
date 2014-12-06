@@ -2,6 +2,8 @@ SIMTOI ships with several minimization engines and includes optional support
 for a few additional engines. The minimization engines attempt to find the best
 set of parameter values given the data and model supplied by the user.
 
+### Standard Output
+
 _Most_ (but not all) minimization engines will write files to
 the specified output directory (either as specified in the text box in the GUI
 or by `-o` on the [command line](Command-Line-Options)). These files are frequently
@@ -10,6 +12,8 @@ best-fit model simulated data, a [summary file](Minimization-Engine-Summary-File
 and the [best fit parameter file](Minimization-Engine-Best-Fit-File).
 _Some_ minimization engines may write additional files to the output directory or
 only produce notifications on a console.
+
+### Plotting results
 
 In many cases the SIMTOI developers have written scripts that parse or plot the 
 results of the minimization engine output. See the documentation below for further
