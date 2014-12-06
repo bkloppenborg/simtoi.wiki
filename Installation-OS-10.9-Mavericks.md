@@ -60,4 +60,4 @@ Please note that you can compile SIMTOI using multiple cores by specifying `make
 
 ### Minimizers
 
-SIMTOI has optional support for several minimization engines. Please see the 
+SIMTOI has optional support for several minimization engines. Please see the [minimizers](Minimizers) page for installation instructions for particular engines.
