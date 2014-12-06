@@ -38,7 +38,8 @@ steepest descent and the Gauss-Newton optimization methods.
 
 ## Bootstrapping Engines
 
-Bootstrap - Levmar
+[Bootstrap - Levmar](Bootstrap---Levmar) - A bootstrapping engine with dynamic
+data recalibration based on Levmar
 
 ## Optional Engines
 
