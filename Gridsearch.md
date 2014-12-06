@@ -2,11 +2,9 @@ The gridsearch minimizer is a N-dimensional, recursive minimization engine for
 evaluating the goodness of fit for a model at regularly spaced intervals 
 throughout an entire parameter space. It may be selected from within the GUI
 or specified by `gridsearch` on the [command line](Command-Line-Options).
-The gridsearch engine will create and periodically write data to the `gridsearch.txt`
-file. After the minimization has completed, it will write a 
-[summary file](Minimization Engine Summary File) and
-[best-fit file](Minimization-Engine-Best-Fit-File) to the output directory
-and set the model parameters to the best-fit values automatically.
+In addition to the [standard output files](Minimization-Engines#standard-engine-output)
+produced at the end of the minimization, the gridsearch engine will also 
+periodically write data to the `gridsearch.txt` file.
 
 ## Usage
 
@@ -35,4 +33,4 @@ For example:
 ```
 
 At present SIMTOI does not include any utilities for visualizing this file,
-but it is fairly easy to plot in programs such as `gnuplot`.
+but it is fairly easy to plot in programs like `gnuplot`.
