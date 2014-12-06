@@ -1,9 +1,9 @@
 [Home](index)
 
 * [Getting Started](startup)
-** [Installation](installation)
-** [Examples](examples)
+    * [Installation](installation)
+    * [Examples](examples)
 *[Fine details](details)
-** [Models](models)
-** [Minimiers](minimizers)
+    * [Models](models)
+    * [Minimiers](minimizers)
 *[Development](developers)
