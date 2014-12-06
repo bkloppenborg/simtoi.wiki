@@ -1,7 +1,7 @@
 Support for SIMTOI on Apple devices is incomplete. We have successfully
 built and used `liboi` on Intel HD Graphics 40000 devices; however, there
 are a few lingering OpenGL issues that prohibit `SIMTOI` from executing
-correctly on Apple OSX devices 
+correctly on OSX
 ([see issue 101](https://github.com/bkloppenborg/simtoi/issues/101)).
 The `SIMTOI` developers do not have direct access to Apple hardware, therefore
 we would be grateful to anyone who could assist with development on this
