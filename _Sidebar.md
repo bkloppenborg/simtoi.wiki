@@ -5,5 +5,5 @@
     * [Examples](examples)
 * [Fine details](details)
     * [Models](models)
-    * [Minimiers](minimizers)
+    * [Minimization Engines](Minimization-Engines)
 * [Development](developers)
