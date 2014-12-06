@@ -20,8 +20,11 @@ only produce notifications on a console.
 ### Plotting results
 
 In many cases the SIMTOI developers have written scripts that parse or plot the 
-results of the minimization engine output. See the documentation below for further
-details.
+results of the minimization engine output. For example, the results of any minimizer
+that generates the aforementioned "standard engine output" may be visualized
+using the `plot_data.py` script located in the `simtoi/bin` directory. Other
+minimization engines may have different tools. See the documentation below for 
+additional details.
 
 ## Standard Engines
 
