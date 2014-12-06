@@ -9,6 +9,12 @@ MultiNest generates a series of files prefixed by `multinest` in the
 output directory. The content of these files is documented in the 
 MultiNest ReadMe and related literature.
 
+SIMTOI includes a few scripts for parsing and plotting the output of
+MultiNest. These may be found in the `simtoi/src/scripts` directory.
+These Python scripts are internally documented following the
+[PEP8 standard](https://www.python.org/dev/peps/pep-0008/) and have
+help which may be found by running the script with a `-h` option.
+
 ## Licensing and use
 
 MultiNest is freely available for academic use, 
