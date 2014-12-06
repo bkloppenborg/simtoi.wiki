@@ -46,3 +46,6 @@ Benchmark Test completed!
 Completed 1000 iterations in 4.78700 seconds.
 Throughput: 208.89910 iterations/second.
 ```
+
+There may be slight variations in the output of the reduced chi-squared due to
+floating point precision issues in the summation kernels.
