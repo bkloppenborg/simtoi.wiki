@@ -2,7 +2,7 @@
 
 * [Getting Started](Getting-Started)
     * [Installation](Installation)
-    * [Examples](examples)
+    * [Examples](Examples)
 * Fine details
     * [Models](Models)
     * [Minimization Engines](Minimization-Engines)
