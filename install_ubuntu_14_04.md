@@ -46,3 +46,19 @@ from past experience.
     ./liboi_benchmark
 
 ## SIMTOI
+
+### Prerequisites
+
+In addition to the perquisites for liboi, the following packages need to be
+installed.
+
+    sudo apt-get install libqt4-dev liblapack-dev libblas-dev libglm-dev
+
+### Building
+
+    git clone https://github.com/bkloppenborg/simtoi.git
+    cd simtoi
+    git submodule update --init
+    cd build
+    cmake ..
+    make
