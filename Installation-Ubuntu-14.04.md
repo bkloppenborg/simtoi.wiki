@@ -62,3 +62,7 @@ installed.
     cd build
     cmake ..
     make
+
+### Minimizers
+
+SIMTOI has optional support for several minimization engines. Please see the [minimizers](Minimizers) page for installation instructions for particular engines.
