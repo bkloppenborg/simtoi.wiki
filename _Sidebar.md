@@ -3,8 +3,8 @@
 * [Getting Started](Getting-Started)
     * [Installation](Installation)
     * [Examples](examples)
-* [Fine details](details)
-    * [Models](models)
+* Fine details
+    * [Models](Models)
     * [Minimization Engines](Minimization-Engines)
     * [Scripting / CLI](Command-Line-Options)
 * [Development / Contributing](Contributing)
