@@ -10,9 +10,9 @@ and Fabien Baron ([Georgia State University](http://gsu.edu)) with
 
 ## Installation instructions
 
-At present the only installation method for SIMTOI is compiling from source
-although we are presently making modifications to support packaging on 
-RedHat and Debian-based distributions.
+At present the only installation method for SIMTOI is compiling from source.
+We are making modifications to support binary installers for Debian- and 
+RedHat-based Linux distributions.
 Please see the [installation](Installation) page for further details.
 
 ## Know issues and bug reporting
