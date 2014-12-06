@@ -58,6 +58,7 @@ During the `cmake ..` step CMake will attempt to find the necessary libraries. I
 
 Please note that you can compile SIMTOI using multiple cores by specifying `make -jN` where `N` is the number of cores in your machine.
 
-### Minimizers
+### Additional minimization engines
 
-SIMTOI has optional support for several minimization engines. Please see the [minimizers](Minimizers) page for installation instructions for particular engines.
+By default `SIMTOI` ships with a few minimization engines built-in; however, additional 
+SIMTOI has optional support for several minimization engines. Please see the [minimizers](Minimizers) page for additional installation instructions.
