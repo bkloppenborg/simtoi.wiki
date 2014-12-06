@@ -7,7 +7,7 @@ In addition to the
 [standard output files](Minimization-Engines#standard-engine-output)
 MultiNest generates a series of files prefixed by `multinest` in the
 output directory. The content of these files is documented in the 
-MultiNest readme and other literature.
+MultiNest ReadMe and related literature.
 
 ## Licensing and use
 
