@@ -11,7 +11,7 @@ is executed must:
 * Have access to a (local) window manager
 * Use a window manager with OpenGL / OpenCL support
 
-## Arguments and example usage
+## Options
 
 ```
 Command line usage: simtoi [...]
@@ -32,7 +32,7 @@ In all cases, SIMTOI must be executed on a valid display on a computer with a
 with a video card which supports OpenCL, OpenGL, and OpenCL-OpenGL interop.
 ```
 
-## Examples
+## Example usage
 
 Execute SIMTOI on various data sets using a pre-defined model file and the
 levmar minimization engine:
