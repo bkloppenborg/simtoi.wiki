@@ -1,4 +1,4 @@
-[Home](index)
+[Home](Home)
 
 * [Getting Started](startup)
     * [Installation](Installation)
