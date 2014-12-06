@@ -1,7 +1,7 @@
 [Home](index)
 
 * [Getting Started](startup)
-    * [Building and Installation](installation)
+    * [Installation](Installation)
     * [Examples](examples)
 * [Fine details](details)
     * [Models](models)
