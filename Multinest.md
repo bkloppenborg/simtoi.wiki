@@ -1,7 +1,9 @@
 [MultiNest](http://ccpforge.cse.rl.ac.uk/gf/project/multinest/) is a Bayesian
 Nested sampling minimization engine which calculates the evidence while
 intelligently exploring the parameter space, even in the presence of
-multiple modes and degeneracies. 
+multiple modes and degeneracies. MultiNest is not distributed with SIMTOI
+due to licensing issues, but can be enabled following the instructions
+below.
 
 In addition to the 
 [standard output files](Minimization-Engines#standard-engine-output)
