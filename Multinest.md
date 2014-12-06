@@ -17,7 +17,7 @@ These Python scripts are internally documented following the
 [PEP8 standard](https://www.python.org/dev/peps/pep-0008/) and have
 help which may be found by running the script with a `-h` option.
 
-## Licensing and use
+## Licensing and Acknowledgement
 
 MultiNest is freely available for academic use, 
 but is subject to some 
