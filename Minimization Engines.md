@@ -38,8 +38,8 @@ steepest descent and the Gauss-Newton optimization methods.
 
 ## Bootstrapping Engines
 
-[Bootstrap - Levmar](Bootstrap---Levmar) - A bootstrapping engine with dynamic
-data recalibration based on Levmar
+[Bootstrap - Levmar](Bootstrap---Levmar) - A repetitive minimization engine with
+dynamic data recalibration to derive realistic uncertainties from model fits.
 
 ## Optional Engines
 
