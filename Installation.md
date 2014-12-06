@@ -1,3 +1,7 @@
+At present the only installation method for SIMTOI is compilation 
+from source. Below we have a few documents which can help you get
+SIMTOI running on your system. 
+
 ## Apple
 
 
