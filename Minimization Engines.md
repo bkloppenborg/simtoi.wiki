@@ -30,7 +30,8 @@ details.
 [Gridsearch](Gridsearch) - A N-dimensional, recursive minimization engine for
 evaluating a model at regularly spaced intervals throughout an entire parameter space.
 
-Levmar
+[Levmar](Levmar) - A Levenberg-Marquardt optimization algorithm: combining the
+steepest descent and the Gauss-Newton optimization methods.
 
 ## Bootstrapping Engines
 
