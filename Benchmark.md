@@ -1,6 +1,8 @@
 The benchmark minimizer is a utility to test the performance of SIMTOI.
-Like all other minimization engines, it may be executed from either the GUI
-or command line. The benchmark engine writes to the console to indicate its
+Like all other minimization engines, it may be used by selecting `benchmark`
+from the drop-down menu in the GUI or by specifying `benchmark` as the engine
+on the [command line](Command-Line-Options).
+The benchmark engine writes to the console to indicate its
 performance. The benchmark engine does not write out any other files.
 
 The performance is dependent on several factors including hardware capabilities,
