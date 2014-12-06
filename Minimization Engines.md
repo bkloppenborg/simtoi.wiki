@@ -2,7 +2,11 @@ SIMTOI ships with several minimization engines and includes optional support
 for a few additional engines. The minimization engines attempt to find the best
 set of parameter values given the data and model supplied by the user.
 
-### Standard Output
+A minimization engine may be selected from within the GUI by choosing the
+appropriate name in the drop-down box. The minimization engine may also be
+selected by specifying name of the engine as a [command line option](Command-Line-Options)
+
+### Standard Engine Output
 
 _Most_ (but not all) minimization engines will write files to
 the specified output directory (either as specified in the text box in the GUI
