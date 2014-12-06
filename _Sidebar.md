@@ -6,4 +6,5 @@
 * [Fine details](details)
     * [Models](models)
     * [Minimization Engines](Minimization-Engines)
+    * [Scripting / CLI](Command-Line-Options)
 * [Development](developers)
