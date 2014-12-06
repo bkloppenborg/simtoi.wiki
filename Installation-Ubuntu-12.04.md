@@ -67,3 +67,8 @@ installed.
     cd build
     cmake ..
     make
+
+### Additional minimization engines
+
+By default `SIMTOI` ships with a few minimization engines built-in; however, additional 
+SIMTOI has optional support for several minimization engines. Please see the [minimizers](Minimizers) page for additional installation instructions.
