@@ -1,7 +1,21 @@
 # Contributing to SIMTOI
 
-We value your feedback about issues you encounter. The more information you
-provide the easier it is for developers to resolve the problem.
+So you are interested in helping us improve SIMTOI? That's awesome! We have
+put together some guidelines that should help you get started quickly and
+easily. Thank you for stopping by!
+
+## TL; DR
+
+If you need help with SIMTOI, please 
+[consult the documentation](https://github.com/bkloppenborg/simtoi/wiki)
+first. If your question is not answered there, you may contact either
+[Brian Kloppenborg](brian@kloppenborg.net) or [Fabien Baron](fbaron@gsu.edu).
+with questions.
+If you are [raising a bug report]()
+please be sure to include as much information as possible so that we may 
+replicate and fix the issue.
+If you have some code that you want to pull-request, please base your contribution 
+against the current development branch and submit your pull request against `develop`. 
 
 ## Reporting Issues
 
