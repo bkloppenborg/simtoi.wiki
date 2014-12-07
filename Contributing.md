@@ -11,7 +11,7 @@ If you need help with SIMTOI, please
 first. If your question is not answered there, you may contact either
 [Brian Kloppenborg](brian@kloppenborg.net) or [Fabien Baron](fbaron@gsu.edu)
 with questions.
-If you are [raising a bug report]()
+If you are [submitting a bug report](#Reporting-Issues)
 please be sure to include as much information as possible so that we may 
 replicate and fix the issue.
 If you have some code that you want to pull-request, please base your contribution 
