@@ -8,7 +8,7 @@ therefore the instructions for `liboi` have been merged with the
 ## Requirements
 
 * A compiler with C++11 support (e.g. gcc/g++ v4.6.3 or later)
-* A graphics card with OpenGL 3.0 (or later) and OpenCL 1.1 (or later)
+* A graphics card with OpenGL 3.3 (or later) and OpenCL 1.1 (or later)
     * Discrete cards from NVIDIA and ATI/AMD work well
     * Intel Integrated / HD / Iris graphics 
       [being tested](https://github.com/bkloppenborg/simtoi/issues/103)
