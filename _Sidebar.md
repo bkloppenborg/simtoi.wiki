@@ -3,8 +3,12 @@
 * [Getting Started](Getting-Started)
     * [Installation](Installation)
     * [Examples](Examples)
+    * [Save format](JSON-Save-Format)
 * Fine details
     * [Models](Models)
     * [Minimization Engines](Minimization-Engines)
     * [Scripting / CLI](Command-Line-Options)
 * [Development / Contributing](Contributing)
+    * Add a model
+    * Add a model feature
+    * Add an engine
