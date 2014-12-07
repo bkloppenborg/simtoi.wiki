@@ -9,7 +9,7 @@ easily. Thank you for stopping by!
 If you need help with SIMTOI, please 
 [consult the documentation](https://github.com/bkloppenborg/simtoi/wiki)
 first. If your question is not answered there, you may contact either
-[Brian Kloppenborg](brian@kloppenborg.net) or [Fabien Baron](fbaron@gsu.edu).
+[Brian Kloppenborg](brian@kloppenborg.net) or [Fabien Baron](fbaron@gsu.edu)
 with questions.
 If you are [raising a bug report]()
 please be sure to include as much information as possible so that we may 
