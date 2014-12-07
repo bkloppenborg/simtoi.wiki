@@ -3,7 +3,7 @@
 * [Getting Started](Getting-Started)
     * [Installation](Installation)
     * [Examples](Examples)
-    * Save format
+    * [Save format](JSON-Save-Format)
 * Fine details
     * [Models](Models)
     * [Minimization Engines](Minimization-Engines)
