@@ -17,11 +17,35 @@ replicate and fix the issue.
 If you have some code that you want to pull-request, please base your contribution 
 against the current development branch and submit your pull request against `develop`. 
 
-## Reporting Issues
+## Bug reports
 
-Issues should be reported to the [issue tracker](https://github.com/bkloppenborg/simtoi/issues?state=open).
+A bug is a _demonstrable problem_ that is caused by code in the repository.
+Good bug reports are extremely helpful. Thank you!
 
-Issues can also be used to submit feature requests.
+Guidelines for bug reports
+
+1. **Use github issue search** - check to see if the issue has already been reported
+2. **Check to see if the issue has been fixed** - Attempt to replicae the issue by using
+   the latest `develop` branch.
+3. **Isolate the problem** - ideally create a reduced test case where the bug happens
+4. **Include as much information as possible** - tell us which operating system (vendor
+   and version) you are using, what video card you are using, and any other relevant
+   information you deem useful to the bug report.
+
+Once you have all of this information, bugs should be reported to the 
+[issue tracker](https://github.com/bkloppenborg/simtoi/issues?state=open).
+
+## Feature requests
+
+We are always interested in improving SIMTOI by adding additional functionality,
+but before you make a suggestion please:
+
+1. Search for existing 
+[enhancements in the issue tracker](https://github.com/bkloppenborg/simtoi/labels/enhancement)
+to see if someone else has requested a similar or related feature
+
+2. Remember, it is _up to you_ to make a strong case to convince the project leads
+about the merit of the feature. 
 
 ## Submitting Pull Requests
 
@@ -33,7 +57,11 @@ into the stable `master` branch.
 Please try to rebase your changes on the current master branch before
 submitting. This keeps the git history cleaner and easier to understand.
 
-## Support ##
+## Documentation
 
-Feel free to send an email to bkloppenborg@gmail.com with any problems or
-questions.
+All of our documentation can be found on the 
+[SIMTOI wiki](https://github.com/bkloppenborg/simtoi/wiki).
+If you would like to write some documentation, please coordinate with either
+Brian or Fabien (contact information above). If like to write, but need a little
+inspiration, check out our list of items needing documentation on the
+[issue tracker](https://github.com/bkloppenborg/simtoi/labels/documentation).
