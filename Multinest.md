@@ -29,7 +29,7 @@ to the
 
 ## Installing
 
-SIMTOI includes optional support for MultiNest. In order to enable MultiNest, download, compile, and install the CMake version of MultiNest. SIMTOI has been tested with MultiNest v3.7, but should work with more recent version as well (as long as the API hasn't changed). SIMTOI will automatically attempt to locate MultiNest. If it is found, you will get a message similar to the following during the CMake stage:
+SIMTOI includes optional support for MultiNest. In order to enable MultiNest, download, compile, and install the CMake version of MultiNest. SIMTOI has been tested with MultiNest v3.7, but should work with more recent version as well (as long as the API hasn't changed). SIMTOI will automatically attempt to locate MultiNest in the default installation directory (`CMAKE_INSTALL_PREFIX`) for your system. If you  have installed MultiNest to a local directory, add `-DMULTINEST_ROOT=/path/to/multinest/root_dir` to the CMake stage below. If it is found, you will get a message similar to the following during the CMake stage:
 
 ```
 # cmake ..
