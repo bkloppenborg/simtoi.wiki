@@ -1,0 +1,44 @@
+SIMTOI uses a lightweight text-based data exchange format called 
+[JSON](http://www.json.org/) for saving models. JSON files are read
+and written using the [json-cpp](https://github.com/open-source-parsers/jsoncpp)
+library. 
+
+Here is a sample of the curren JSON save format
+
+```JSON
+
+{
+	"_file_info" : "Save file from the SImulation and Modeling Tool for Optical Interferometry (SIMTOI). See https://github.com/bkloppenborg/simtoi for information about this format.",
+	"area_height" : 128,
+	"area_scale" : 0.025,
+	"area_width" : 128,
+	"model_0" : 
+	{
+		"base_data" : 
+		{
+			"color" : [ 1, 0, 0, false, 0 ],
+			"diameter" : [ 2.5, 1, 3, true, 0 ],
+			"inclination" : [ 0, 0, 0, false, 0 ],
+			"position_angle" : [ 0, 0, 0, false, 0 ],
+			"z_axis_rotation" : [ 0, 0, 0, false, 0 ],
+			"z_axis_rotational_period" : [ 0, 0, 100, false, 1 ]
+		},
+		"base_id" : "sphere",
+		"position_data" : 
+		{
+			"E" : [ 0, -1, 1, false, 0.1 ],
+			"N" : [ 0, -1, 1, false, 0.1 ]
+		},
+		"position_id" : "xy",
+		"shader_data" : 
+		{
+			"alpha" : [ 0.5, 0.1, 1, true, 0 ]
+		},
+		"shader_id" : "ldl_power_law"
+	}
+}
+```
+
+Each data line has the following format
+
+    "parameter": [value, lower_bound, upper_bound, is_free, step_size]
