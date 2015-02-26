@@ -1,4 +1,7 @@
-SIMTOI has native support for two types of data
+SIMTOI has native support for two types of data:
+
+* [Optical Interferometry Exchange Format (OIFITS)](#optical-interferometry-exchange-format-oifits)
+* [Broadband Photometry](#broadband-photometric-data)
 
 ## Optical Interferometry Exchange Format (OIFITS)
 
