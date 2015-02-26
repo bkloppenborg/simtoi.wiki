@@ -11,8 +11,8 @@ data. At the present time SIMTOI does not support high spectral dispersion obser
 
 SIMTOI uses [liboi](https://github.com/bkloppenborg/liboi) for reading and simulating
 OIFITS data. SIMTOI regards an OIFITS file as a complete observation which should be
-simulated. Thus when SIMTOI opens an OIFITS file it will calculate the average Julian
-Date and average wavelength and use these for the simulation.
+simulated. Thus the average Julian date and average wavelength are computed for each
+file and used during the simulation as described below.
 
 ### How SIMTOI simulates OIFITS data
 
@@ -30,23 +30,29 @@ For every OIFITS file SIMTOI completes the following steps to simulate OIFITS da
 
 ## Broadband photometric data
 
-SIMTOI supports broadband photometry in the UBVRIJHKLM filters. Photometric
-observations are simulated by rendering a model at the *mean* filter wavelength.
-Filters may be specified by name (see below for limitations) or by wavelength
-(in meters).
+In SIMTOI 2.0 and later the program has built-in support for broadband
+photometry in UBVRIJHKLMN and custom-defined filters.
+Broadband photometry is calculated using the *mean* wavelength of the specified
+filter, thus emission/absorption due to atomic/molecular lines are not considered.
 
 ### Data format
 
-SIMTOI can read photometric data files that conform to the [AAVSO data format](http://www.aavso.org/format-data-file). The AAVSO format consists of a series
-of comma-separated fields in which a single line denotes a single observation.
-The format is as follows:
+SIMTOI can read photometric data files that conform to the [AAVSO data format](http://www.aavso.org/format-data-file). 
+In short, this format consists of a series of comma-separated fields in which
+a single line denotes a single observation. Although SIMTOI parses each line, only
+the first five fields in the format are used. These files are as follows:
 
     JD, Magnitude, Uncertainty, HQUncertainty, Band, ...
 
-Although SIMTOI will parse the entire line, only the Julian Date (JD), magnitude,
-uncertainty, and (photometric) band will be used.
+Where JD is the Julian Date, HQUncertainty is the uncertainty assigned by the AAVSO
+(often blank), and Band is one of the standard photometric filters discussed 
+below. Band may also be a floating point value interpreted to have meters as units.
 
-The band may be specified in meters or use one of the following common abbreviations:
+Because OpenGL permits only normalized fluxes, SIMTOI will use the first observation
+in the file to set a zero point. Thus it is suggested that the user provide only one
+photometric filter per data file.
+
+### Supported filters
 
 | Band| Wavelength | Band | Wavelength |
 |-----|------------|------|------------|
@@ -65,5 +71,16 @@ The filter values for LMN and Q were taken from the
 [Wikipedia article on photometric systems](http://en.wikipedia.org/wiki/Photometric_system), but
 should be close enough to be useful.
     
-### How photometry is simulated
-    
+### How a photometric point is simulated
+
+1. Set the Julian Date
+2. Set the wavelength (via. lookup value computed during import)
+3. Sets model parameters as given in the GUI or specified by the minimization engine
+4. Converts model temperature to model fluxes for every model
+5. Normalizes the fluxes using the maximum flux computed in step 4.
+   This step is necessary because of limitations imposed by OpenGL.
+6. Renders each model to a 4x multi-sample anti-aliasing (4x MAA) off-screen render buffer
+7. Hands the OpenGL image to [liboi](https://github.com/bkloppenborg/liboi) which computes
+   the sum of the image
+8. Computes the photometric value by `value = -2.5 log10(flux)`
+9. Normalizes the simulated value to the first photometric point in the file
