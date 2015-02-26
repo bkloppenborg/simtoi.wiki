@@ -13,15 +13,15 @@ uncertainty, and (photometric) band will be used.
 
 SIMTOI un
 
-Band| Wavelength | Band | Wavelength
-------------------------------------
-U   | 365 nm     | J    | 1.220 um
-B   | 445 nm     | H    | 1.630 um
-V   | 551 nm     | K    | 1.290 um
-R   | 658 nm     | L    | 3.450 um
-I   | 806 nm     | M    | 4.750 um
-    |            | N    | 10.5 um
-    |            | Q    | 21.0 um
+| Band| Wavelength | Band | Wavelength |
+|-----|------------|------|------------|
+| U   | 365 nm     | J    | 1.220 um   |
+| B   | 445 nm     | H    | 1.630 um   |
+| V   | 551 nm     | K    | 1.290 um   |
+| R   | 658 nm     | L    | 3.450 um   |
+| I   | 806 nm     | M    | 4.750 um   |
+|     |            | N    | 10.5 um    |
+|     |            | Q    | 21.0 um    |
     
    
     
