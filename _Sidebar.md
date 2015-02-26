@@ -5,6 +5,7 @@
     * [Examples](Examples)
     * [Save format](JSON-Save-Format)
 * Fine details
+    * [Data formats](Data)
     * [Models](Models)
     * [Minimization Engines](Minimization-Engines)
     * [Scripting / CLI](Command-Line-Options)
