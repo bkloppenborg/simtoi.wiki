@@ -9,7 +9,7 @@ easily. Thank you for stopping by!
 If you need help with SIMTOI, please 
 [consult the documentation](https://github.com/bkloppenborg/simtoi/wiki)
 first. If your question is not answered there, you may contact either
-[Brian Kloppenborg](brian@kloppenborg.net) or [Fabien Baron](fbaron@gsu.edu)
+Brian Kloppenborg(<brian@kloppenborg.net>) or Fabien Baron (<fbaron@gsu.edu>)
 with questions.
 If you are [submitting a bug report](#reporting-issues)
 please be sure to include as much information as possible so that we may 
@@ -25,7 +25,7 @@ Good bug reports are extremely helpful. Thank you!
 Guidelines for bug reports
 
 1. **Use github issue search** - check to see if the issue has already been reported
-2. **Check to see if the issue has been fixed** - Attempt to replicae the issue by using
+2. **Check to see if the issue has been fixed** - Attempt to replicate the issue by using
    the latest `develop` branch.
 3. **Isolate the problem** - ideally create a reduced test case where the bug happens
 4. **Include as much information as possible** - tell us which operating system (vendor
