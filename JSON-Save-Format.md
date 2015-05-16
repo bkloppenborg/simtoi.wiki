@@ -6,39 +6,35 @@ library.
 Here is a sample of the curren JSON save format
 
 ```JSON
-
 {
 	"_file_info" : "Save file from the SImulation and Modeling Tool for Optical Interferometry (SIMTOI). See https://github.com/bkloppenborg/simtoi for information about this format.",
 	"area_height" : 128,
-	"area_scale" : 0.025,
+	"area_scale" : 0.05,
 	"area_width" : 128,
 	"model_0" : 
 	{
 		"base_data" : 
 		{
-			"color" : [ 1, 0, 0, false, 0 ],
-			"diameter" : [ 2.5, 1, 3, true, 0 ],
-			"inclination" : [ 0, 0, 0, false, 0 ],
-			"position_angle" : [ 0, 0, 0, false, 0 ],
-			"z_axis_rotation" : [ 0, 0, 0, false, 0 ],
-			"z_axis_rotational_period" : [ 0, 0, 100, false, 1 ]
+			"T_eff" : [ 5000, 2000, 1000000, false, 100, 0 ],
+			"diameter" : [ 1, 0, 1, true, 0.05, 2 ],
+			"inclination" : [ 0, -180, 180, false, 1, 2 ],
+			"position_angle" : [ 0, 0, 360, false, 0.1, 2 ],
+			"z_axis_rotation" : [ 0, 0, 360, false, 1, 2 ],
+			"z_axis_rotational_period" : [ 0, 0, 100, false, 1, 4 ]
 		},
 		"base_id" : "sphere",
 		"position_data" : 
 		{
-			"E" : [ 0, -1, 1, false, 0.1 ],
-			"N" : [ 0, -1, 1, false, 0.1 ]
+			"E" : [ 0, -1, 1, false, 0.1, 2 ],
+			"N" : [ 0, -1, 1, false, 0.1, 2 ]
 		},
 		"position_id" : "xy",
-		"shader_data" : 
-		{
-			"alpha" : [ 0.5, 0.1, 1, true, 0 ]
-		},
-		"shader_id" : "ldl_power_law"
+		"shader_data" : null,
+		"shader_id" : "default"
 	}
 }
 ```
 
 Each data line has the following format
 
-    "parameter": [value, lower_bound, upper_bound, is_free, step_size]
+    "parameter": [value, lower_bound, upper_bound, is_free, step_size, decimal_places]
