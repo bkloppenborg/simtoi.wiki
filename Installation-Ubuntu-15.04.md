@@ -1,4 +1,4 @@
-Ubuntu 14.10 build and installation instructions
+Ubuntu 15.04 build and installation instructions
 ========
 
 The following are the minimial installation and build instructions for
