@@ -35,6 +35,7 @@ If you are interested in helping fix this issue, please see the
 
 ## Ubuntu Linux
 
+* [Ubuntu 15.04](Installation-Ubuntu-15.04)
 * [Ubuntu 14.10](Installation-Ubuntu-14.10)
 * [Ubuntu 14.04](Installation-Ubuntu-14.04)
 * [Ubuntu 12.04](Installation-Ubuntu-12.04)
