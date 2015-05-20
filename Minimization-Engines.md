@@ -44,3 +44,4 @@ dynamic data recalibration to derive realistic uncertainties from model fits.
 ## Optional Engines
 
 [MultiNest](Multinest) - A Bayesian Nested Sampling Minimizer
+[NLOpt](NLOpt) - An open source library providing several engines for non-linear optimization
