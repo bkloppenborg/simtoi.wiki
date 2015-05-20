@@ -15,15 +15,15 @@ and will only be updated for future versions by request.
 
     sudo apt-get install build-essential g++ cmake libccfits0 libccfits-dev git
     sudo apt-get install libglu1-mesa libglu1-mesa-dev
-    sudo apt-get install opencl-headers ocl-icd-libopencl1
+    sudo apt-get install opencl-headers ocl-icd-opencl-dev ocl-icd-libopencl1
 
 ### NVIDIA GPUs
 
-With the introduction of Ubuntu 14.10, OpenCL on NVIDIA devices requires not only
-the NVIDIA drivers and OpenCL ICD, but also the Unified Virtual Memory kernel module.
+OpenCL on NVIDIA devices requires not only the NVIDIA drivers and OpenCL ICD, 
+but also the Unified Virtual Memory kernel module to operate correctly.
 All of this software can be installed using the following commands:
 
-    sudo apt-get install nvidia-331 nvidia-opencl-icd-331 nvidia-331-uvm nvidia-modprobe nvidia-opencl-dev 
+    sudo apt-get install nvidia-346 nvidia-opencl-icd-346 nvidia-346-uvm nvidia-modprobe nvidia-opencl-dev 
     sudo reboot
 
 ### AMD/ATI GPUs
