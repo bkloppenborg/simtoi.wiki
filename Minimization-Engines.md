@@ -2,6 +2,11 @@ SIMTOI ships with several minimization engines and includes optional support
 for a few additional engines. The minimization engines attempt to find the best
 set of parameter values given the data and model supplied by the user.
 
+To get a list of all supported minimization engines and their IDs, run the
+following command on the console:
+
+    simtoi --list-engines
+
 A minimization engine may be selected from within the GUI by choosing the
 appropriate name in the drop-down box. The minimization engine may also be
 selected by specifying name of the engine as a [command line option](Command-Line-Options)
