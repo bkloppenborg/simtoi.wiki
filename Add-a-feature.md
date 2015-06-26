@@ -61,3 +61,20 @@ Features access model's pixels using the `CModel::GetPixelTemperatures`.
 Features may determine where they are applicable by using the `CModel::FindPixels`
 function which will provide a list of pixel IDs which should be modified.
 See the `CUniformSpot` feature for an example of this process.
+
+## 5. Register your feature with the feature factory
+
+Add your feature to the `load` function found in `src/features/load_features.cpp`
+following the syntax used with the `CUniformSpot` feature.
+
+## 6. Compile and run simtoi
+
+Lastly re-run CMake, build SIMTOI, and run it. You should find your featre has been
+automatically added to the model creation GUI.
+
+```
+cd build
+cmake ..
+make
+../bin/simtoi
+```
