@@ -3,4 +3,4 @@ only one feature, a uniform spot, is implemented:
 
 | Feature ID               | Description                                                 |
 |--------------------------|-------------------------------------------------------------|
-| uniform_spot             | Uniform spot                                                |
+| uniform_spot             | A stellar spot of uniform temperature                       |
