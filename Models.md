@@ -13,6 +13,6 @@ This page describes the models, positions, shaders, and features available for u
 | Model ID                 | Description                                                 |
 |--------------------------|-------------------------------------------------------------|
 | cylinder                 | A simple cylindrical model with hard edges                  |
-| disk_andrews2009         | Flared Disk (Andrews 2009)                                  |
-| disk_concentric_rings    | Concentric Ring Disk                                        |
-| disk_pascucci2004        | Flared Disk (Pascucci 2004)                                 |
+| disk_andrews2009         | A flared Disk following the density equation in Andrews (2009) |
+| disk_concentric_rings    | A disk consisting of a series of concentric rings connected at the midplane |
+| disk_pascucci2004        | A flared Disk following the density equation in Pascucci (2004) |
