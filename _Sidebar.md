@@ -15,3 +15,4 @@
     * Add a model
     * Add a model feature
     * Add an engine
+    * Add a shader
