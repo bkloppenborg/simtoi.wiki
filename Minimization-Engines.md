@@ -61,7 +61,12 @@ to determine their requirements.
 | Engine ID                | Description                                                 |
 |--------------------------|-------------------------------------------------------------|
 | [multinest](Multinest) | Multinest (Nested Sampling) - global                          |
-| [NLOpt engines](NLOpt):  |                                                             |
+
+There are also several engines from the NLOpt library. See our [NLOpt](NLOpt) page for
+more information about the following engines:
+
+| Engine ID                | Description                                                 |
+|--------------------------|-------------------------------------------------------------|
 | nlopt_amoeba             | Amoeba (Nelder-Mead Simplex) - local                        |
 | nlopt_bobyqa             | Powell's BOBYQA - local                                     |
 | nlopt_cobyla             | Constrained Optimization BY Linear Approximations - local   |
