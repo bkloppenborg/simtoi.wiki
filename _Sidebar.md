@@ -4,7 +4,7 @@
     * [Installation](Installation)
     * [Examples](Examples)
     * [Save format](JSON-Save-Format)
-* Fine details
+* Details
     * [Supported data formats](Data)
     * [Models](Models)
     * [Minimization Engines](Minimization-Engines)
