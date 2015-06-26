@@ -1,5 +1,5 @@
 Adding a model to SIMTOI is not a particularly difficult process, but it requires
-a few steps that are not straightforward. 
+a few steps that are not obvious without a understanding of how SIMTOI is designed. 
 The instructions below give an overview of the whole process. 
 After reading this document it will probably be useful to inspect a simple model,
 like `CSphere` to see how things fit together.
