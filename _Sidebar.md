@@ -13,6 +13,6 @@
     * [Scripting / CLI](Command-Line-Options)
 * [Development / Contributing](Contributing)
     * [Add a model](Add-a-model-to-simtoi)
-    * Add a surface feature
+    * [Add a "surface" feature](Add-a-feature)
     * Add an engine
     * Add a shader
