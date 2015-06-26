@@ -9,13 +9,14 @@ were written on 2015-May-19 against
     
 and will only be updated for future versions by request.
 
-## liboi
+## Prerequisites
 
-### Prerequisites
+The following software must be installed on your machine to build SIMTOI:
 
     sudo apt-get install build-essential g++ cmake libccfits0 libccfits-dev git
     sudo apt-get install libglu1-mesa libglu1-mesa-dev
     sudo apt-get install opencl-headers ocl-icd-opencl-dev ocl-icd-libopencl1
+    sudo apt-get install libqt4-dev liblapack-dev libblas-dev libglm-dev
 
 ### NVIDIA GPUs
 
@@ -53,31 +54,7 @@ drivers, Intel GPUs are not supported. There is a potential solution to this iss
 but it remains unimplemented. Follow [issue 103](https://github.com/bkloppenborg/simtoi/issues/103)
 on the bug tracker for further details.
 
-### Building
-
-    git clone https://github.com/bkloppenborg/liboi.git
-    cd liboi
-    git submodule update --init
-    cd build
-    cmake ..
-    make
-    
-### Verifying functionality
-
-    cd liboi/bin
-    ./liboi_tests
-    ./liboi_benchmark
-
-## SIMTOI
-
-### Prerequisites
-
-In addition to the perquisites for liboi, the following packages need to be
-installed.
-
-    sudo apt-get install libqt4-dev liblapack-dev libblas-dev libglm-dev
-
-### Building
+## Building
 
     git clone https://github.com/bkloppenborg/simtoi.git
     cd simtoi
@@ -86,7 +63,7 @@ installed.
     cmake ..
     make
 
-### Additional minimization engines
+## Additional minimization engines
 
 By default `SIMTOI` ships with a few minimization engines built-in; however, 
 SIMTOI has optional support for several minimization engines. Please see the [minimization engine](Minimization-Engines) page for additional installation instructions.
