@@ -12,7 +12,7 @@
     * [Minimization Engines](Minimization-Engines)
     * [Scripting / CLI](Command-Line-Options)
 * [Development / Contributing](Contributing)
-    * [Add a model](Add a model to SIMTOI)
+    * [Add a model](add-model-to-simtoi)
     * Add a surface feature
     * Add an engine
     * Add a shader
