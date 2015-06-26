@@ -13,6 +13,6 @@
     * [Scripting / CLI](Command-Line-Options)
 * [Development / Contributing](Contributing)
     * Add a model
-    * Add a model feature
+    * Add a surface feature
     * Add an engine
     * Add a shader
