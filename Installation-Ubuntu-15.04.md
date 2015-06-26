@@ -9,7 +9,7 @@ were written on 2015-May-19 against
     
 and will only be updated for future versions by request.
 
-## Prerequisites
+## 1. Prerequisites
 
 The following software must be installed on your machine to build SIMTOI:
 
@@ -18,7 +18,7 @@ The following software must be installed on your machine to build SIMTOI:
     sudo apt-get install opencl-headers ocl-icd-opencl-dev ocl-icd-libopencl1
     sudo apt-get install libqt4-dev liblapack-dev libblas-dev libglm-dev
 
-### NVIDIA GPUs
+### 1.1 NVIDIA GPUs
 
 OpenCL on NVIDIA devices requires not only the NVIDIA drivers and OpenCL ICD, 
 but also the Unified Virtual Memory kernel module to operate correctly.
@@ -27,7 +27,7 @@ All of this software can be installed using the following commands:
     sudo apt-get install nvidia-346 nvidia-opencl-icd-346 nvidia-346-uvm nvidia-modprobe nvidia-opencl-dev 
     sudo reboot
 
-### AMD/ATI GPUs
+### 1.2 AMD/ATI GPUs
 
 At present Ubuntu does not distribute both the OpenGL and OpenCL drivers for 
 AMD/ATI GPUs/CPUs. To install the OpenGL drivers you can use the package
@@ -47,14 +47,14 @@ After both drivers are installed, reboot your machine
 
     sudo reboot
 
-### Intel GPUs
+### 1.3 Intel GPUs
 
 Due to a lack of OpenCL-OpenGL interoperability in the MESA OpenGL and Beignet OpenCL
 drivers, Intel GPUs are not supported. There is a potential solution to this issue,
 but it remains unimplemented. Follow [issue 103](https://github.com/bkloppenborg/simtoi/issues/103)
 on the bug tracker for further details.
 
-## Building
+## 2. Building
 
     git clone https://github.com/bkloppenborg/simtoi.git
     cd simtoi
@@ -63,7 +63,7 @@ on the bug tracker for further details.
     cmake ..
     make
 
-## Additional minimization engines
+## 3. Additional minimization engines
 
 By default `SIMTOI` ships with a few minimization engines built-in; however, 
 SIMTOI has optional support for several minimization engines. Please see the [minimization engine](Minimization-Engines) page for additional installation instructions.
