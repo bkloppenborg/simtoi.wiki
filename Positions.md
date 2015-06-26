@@ -6,4 +6,4 @@ astronomical conventions, but may be named somewhat oddly to maintain backwards 
 |--------------------------|-------------------------------------------------------------|
 | orbit_bound              | Determines the position of a model from a Keplerian orbit   |
 | xy                       | Places a model in the plane of the sky (x=East,y=North,z=0)     |
-| xyz                      | Position a model within the (x=East,y=North,Z) Cartesian coordinate system |
+| xyz                      | Position a model within the (x=East,y=North,z=away) Cartesian coordinate system |
