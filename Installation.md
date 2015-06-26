@@ -1,9 +1,10 @@
 At present the only installation method for `SIMTOI` is compilation 
 from source. Below we have a few documents which can help you get
-`SIMTOI` running on your system. SIMTOI depends on the
+`SIMTOI` running on your system. SIMTOI use the 
 [OpenCL Interferometry Library (liboi)](https://github.com/bkloppenborg/liboi)
-therefore the instructions for `liboi` have been merged with the
-`SIMTOI` instructions.
+to compute interferometric quantities.
+`liboi` is included as a git submodule, thus the prerequisites for SIMTOI also
+solve all prerequisites for `liboi` too.
 
 ## Requirements
 
