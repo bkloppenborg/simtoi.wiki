@@ -35,6 +35,6 @@ Here is a sample of the curren JSON save format
 }
 ```
 
-Each data line has the following format
+Each parameter line has the following format:
 
     "parameter": [value, lower_bound, upper_bound, is_free, step_size, decimal_places]
