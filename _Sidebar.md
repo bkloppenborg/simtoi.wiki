@@ -7,6 +7,7 @@
 * Details
     * [Supported data formats](Data)
     * [Models](Models)
+    * [Positioning models](Positions)
     * [Minimization Engines](Minimization-Engines)
     * [Scripting / CLI](Command-Line-Options)
 * [Development / Contributing](Contributing)
