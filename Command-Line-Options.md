@@ -17,13 +17,17 @@ is executed must:
 Command line usage: simtoi [...]
 
 Options:
-  -h, --help   : Show this help message and exit
-  -c           : Close SIMTOI after minimization completes [default: off]
-  -d           : Input data file. Specify multiple -d to include 
-                 many data files.
-  -e           : Minimization engine ID (see Wiki)
-  -m           : Model input file
-  -o           : Output directory
+  -h, --help       : Show this help message and exit
+  -c               : Close SIMTOI after minimization completes [default: off]
+  -d               : Input data file. Specify multiple -d to include 
+                     many data files.
+  -e               : Minimization engine ID (see Wiki)
+  -m               : Model input file
+  -o               : Output directory
+  --list-engines   : Lists all registered minimization engines
+  --list-models    : Lists all registered models
+  --list-features  : Lists all registered features
+  --list-positions : Lists all registered position options
 
 SIMTOI also supports QT commands. For instance you can run SIMTOI from a: 
 remotely executed script (or from gnu screen) by adding: 
