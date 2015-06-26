@@ -1,5 +1,6 @@
 SIMTOI places [models](Models) at an (x,y,z) position within OpenGL space by translating
-them as specified by one of several position models.
+them as specified by one of several position models. All positioning models follow
+astronomical conventions, but may be named somewhat oddly to maintain backwards compatibility.
 
 | Position ID              | Description                                                 |
 |--------------------------|-------------------------------------------------------------|
