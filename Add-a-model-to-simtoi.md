@@ -42,6 +42,7 @@ addParameter("T_eff", 5000, 2E3, 1E6, false, 100, "T_eff", "Effective temperatur
 
 Variables that are added via. `addParameter` may be accessed by name in the `mParams`
 datamember (e.g. `mParams["T_eff"].getValue()` returns the effective temperature).
+You may also access several other properties as described in the `CParameter` class.
 
 ## 5. Define a `Create` function
 
