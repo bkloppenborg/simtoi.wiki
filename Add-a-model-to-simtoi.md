@@ -4,7 +4,7 @@ The instructions below give an overview of the whole process.
 After reading this document it will probably be useful to inspect a simple model,
 like `CSphere` to see how things fit together.
 
-## 1. Create a `CModel`
+## 1. Create a subclass of `CModel`
 
 All models in SIMTOI are subclasses of `CModel`.
 The `CModel` class provides several methods for getting/setting parameters, rotation/translation,
