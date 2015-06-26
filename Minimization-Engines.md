@@ -33,21 +33,44 @@ additional details.
 
 ## Standard Engines
 
-[Benchmark](Benchmark) - A non-minimizing engine to test SIMTOI's performance
+The following minimization engines are built-in to SIMTOI and require no
+external libraries
 
-[Gridsearch](Gridsearch) - A N-dimensional, recursive minimization engine for
-evaluating a model at regularly spaced intervals throughout an entire parameter space.
+| Engine ID                | Description                                                 |
+|--------------------------|-------------------------------------------------------------|
+| [benchmark](Benchmark)   | Check the performance of SIMTOI on a given data set         |
+| [gridsearch](Gridsearch) | An N-dimensional, recursive gridsearch at regularly spaced intervals |
+| [levmar](Levmar)         | A Levenberg-Marquardt optimization algorithim               |
 
-[Levmar](Levmar) - A Levenberg-Marquardt optimization algorithm: combining the
-steepest descent and the Gauss-Newton optimization methods.
+## Bootstrapping engines
 
-## Bootstrapping Engines
+These engines perform bootstrap sampling by creating new relizations of the data
+and running a minimization engine on this new, synthetic data set. Be sure to
+read the documentation carefully prior to using these engines.
 
-[Bootstrap - Levmar](Bootstrap---Levmar) - A repetitive minimization engine with
-dynamic data recalibration to derive realistic uncertainties from model fits.
+| Engine ID                | Description                                                 |
+|--------------------------|-------------------------------------------------------------|
+| [bootstrap_levmar](bootstrap-levmar) | A bootstrapping engine which uses Levmar               |
 
 ## Optional Engines
 
-[MultiNest](Multinest) - A Bayesian Nested Sampling Minimizer
+The following minimization engines are *optionally* supported in SIMTOI if they
+are found on the system at compile time. See the documentation for each engine
+to determine their requirements.
 
-[NLOpt](NLOpt) - An open source library providing several engines for non-linear optimization
+| Engine ID                | Description                                                 |
+|--------------------------|-------------------------------------------------------------|
+| [multinest](Multinest) | Multinest (Nested Sampling) - global                          |
+| [NLOpt engines](NLOpt):  |                                                             |
+| nlopt_amoeba             | Amoeba (Nelder-Mead Simplex) - local                        |
+| nlopt_bobyqa             | Powell's BOBYQA - local                                     |
+| nlopt_cobyla             | Constrained Optimization BY Linear Approximations - local   |
+| nlopt_crs2               | Controlled Random Search - global                           |
+| nlopt_direct             | DIviding RECTangles Local - global/local                    |
+| nlopt_directl            | DIviding RECTangles - global                                |
+| nlopt_esch               | ESCH evolutionary algorithm - global                        |
+| nlopt_isres              | Improved Stochastic Ranking Evolution Strategy - global     |
+| nlopt_mlsl_lds           | Multi-Level Single-Linkage + Amoeba - global/local          |
+| nlopt_newuoa             | Powell's NEWUOA - local                                     |
+| nlopt_praxis             | PRincipal AXIS - local                                      |
+| nlopt_sbplx              | Subplex algorithm - local                                   |
