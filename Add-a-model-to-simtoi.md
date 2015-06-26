@@ -40,8 +40,65 @@ the following line:
 addParameter("T_eff", 5000, 2E3, 1E6, false, 100, "T_eff", "Effective temperature (Kelvin)", 0);
 ```
 
+Variables that are added via. `addParameter` may be accessed by name in the `mParams`
+datamember (e.g. `mParams["T_eff"].getValue()` returns the effective temperature).
+
 ## 5. Define a `Create` function
+
+All models must have a `Create` function in order to be registered in the model factory
+class. 
+The creation function simply returns a down-casted shared pointer to your class' constructor.
+For example, the `CSphere::Create` function is as follows:
+
+```c++
+shared_ptr<CModel> CSphere::Create()
+{
+    return shared_ptr<CModel>(new CSphere());
+}
+```
+
 ## 6. Define an `Init` function
+
+All models must have an `Init` function. 
+This function is called once when the model is first created.
+In almost all cases the `Init` function should initialize as much of the model as possible
+including vertices, elements, vertex arrays, OpenGL buffers, shader variables, and
+textures.
+For example the `CSphere` model, creates all of the geometry and uploads it to the GPU.
+The geometry is later scaled using an OpenGL shader.
+
 ## 7. Define a `preRender` function
+
+All models must have a `preRender` function.
+This function is responsible for determining the maximum flux that will be rendered by 
+the model. 
+This function is extremely important as it ensures SIMTOI models with multiple components 
+will have correct flux ratios.
+This function is called prior to rendering a frame, thus doing expensive computations here
+can significantly degrade SIMTOI's performance.
+
 ## 8. Define a `Render` function
+
+All models must have a `Render` function.
+This function actually renders the model, thus it is responsible for setting up the model,
+normalizing the flux, using any loaded shaders, uploading the view, translation, rotation,
+and scale matricies, uploading the texture, and calling any necessary OpenGL drawing functions.
+SIMTOI uses an OpenGL 3.3 compliant context, thus only vertex and element buffers should
+be used.
+
 ## 9. Add your model to the `load()` function in `load_models.cpp`
+
+After your model is fully defined, save it in the `models` subdirectory and add it to
+the `load()` function in the `load_models.cpp` file.
+
+## 10. Compile and run simtoi
+
+Lastly re-run CMake, build SIMTOI, and run it. You should find your model has been
+automatically added to the model creation GUI.
+
+```
+cd build
+cmake ..
+make
+../bin/simtoi
+```
