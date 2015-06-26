@@ -3,6 +3,9 @@ a few steps that are not obvious without a understanding of how SIMTOI is design
 The instructions below give an overview of the whole process. 
 After reading this document it will probably be useful to inspect a simple model,
 like `CSphere` to see how things fit together.
+When designing your model, keep in mind that SIMTOI is designed to be as focused
+on things which are directly observable rather than inferred, thus the developers have
+made a strong effort to re-dimention models into observable units, like milliarcseconds.
 
 ## 1. Create a subclass of `CModel`
 
