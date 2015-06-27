@@ -1,6 +1,6 @@
 Adding a model to SIMTOI is not a particularly difficult process, but it requires
-a few steps that are not obvious without a understanding of how SIMTOI is designed. 
-The instructions below give an overview of the whole process. 
+a few steps that are not obvious without a understanding of how SIMTOI is designed.
+The instructions below give an overview of the whole process.
 After reading this document it will probably be useful to inspect a simple model,
 like `CSphere` to see how things fit together.
 When designing your model, keep in mind that SIMTOI is designed to be as focused
@@ -47,10 +47,10 @@ Variables that are added via. `addParameter` may be accessed by name in the `mPa
 datamember (e.g. `mParams["T_eff"].getValue()` returns the effective temperature).
 You may also access several other properties as described in the `CParameter` class.
 
-## 5. Define a `Create` function
+## 3. Define a `Create` function
 
 All models must have a `Create` function in order to be registered in the model factory
-class. 
+class.
 The creation function simply returns a down-casted shared pointer to your class' constructor.
 For example, the `CSphere::Create` function is as follows:
 
@@ -61,9 +61,9 @@ shared_ptr<CModel> CSphere::Create()
 }
 ```
 
-## 6. Define an `Init` function
+## 4. Define an `Init` function
 
-All models must have an `Init` function. 
+All models must have an `Init` function.
 This function is called once when the model is first created.
 In almost all cases the `Init` function should initialize as much of the model as possible
 including vertices, elements, vertex arrays, OpenGL buffers, shader variables, and
@@ -71,17 +71,17 @@ textures.
 For example the `CSphere` model, creates all of the geometry and uploads it to the GPU.
 The geometry is later scaled using an OpenGL shader.
 
-## 7. Define a `preRender` function
+## 5. Define a `preRender` function
 
 All models must have a `preRender` function.
-This function is responsible for determining the maximum flux that will be rendered by 
-the model. 
-This function is extremely important as it ensures SIMTOI models with multiple components 
+This function is responsible for determining the maximum flux that will be rendered by
+the model.
+This function is extremely important as it ensures SIMTOI models with multiple components
 will have correct flux ratios.
 This function is called prior to rendering a frame, thus doing expensive computations here
 can significantly degrade SIMTOI's performance.
 
-## 8. Define a `Render` function
+## 6. Define a `Render` function
 
 All models must have a `Render` function.
 This function actually renders the model, thus it is responsible for setting up the model,
@@ -90,12 +90,12 @@ and scale matricies, uploading the texture, and calling any necessary OpenGL dra
 SIMTOI uses an OpenGL 3.3 compliant context, thus only vertex and element buffers should
 be used.
 
-## 9. Add your model to the `load()` function in `load_models.cpp`
+## 7. Add your model to the `load()` function in `load_models.cpp`
 
 After your model is fully defined, save it in the `models` subdirectory and add it to
 the `load()` function in the `load_models.cpp` file.
 
-## 10. Compile and run simtoi
+## 8. Compile and run simtoi
 
 Lastly re-run CMake, build SIMTOI, and run it. You should find your model has been
 automatically added to the model creation GUI.
