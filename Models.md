@@ -23,4 +23,6 @@ are connected at the midplane (z=0) by a flux plane.
 The shaders used in these models exclusively absorb light from behind the tesselated surface,
 thus there can be undesired rendering effects when viewed at moderate to high inclinations or
 when the number of rings is very low or very high.
+The accuracy of the inner radius, `r_in` is limited to 0.01 mas due to a decision to accelerate
+the rendering of the midplane.
 
