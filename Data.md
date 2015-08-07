@@ -33,7 +33,7 @@ For every OIFITS file SIMTOI completes the following steps to simulate OIFITS da
 
 ## Broadband photometric data
 
-STarting in SIMTOI 2.0 the program has built-in support for broadband
+Starting in SIMTOI 1.1.1 the program has built-in support for broadband
 photometry in UBVRIJHKLMN and custom-defined filters.
 Broadband photometry is calculated using the *mean* wavelength of the specified
 filter, thus emission/absorption due to atomic/molecular lines are not considered.
