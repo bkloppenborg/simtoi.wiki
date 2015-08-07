@@ -6,7 +6,7 @@ SIMTOI has native support for two types of data:
 ## Optical Interferometry Exchange Format (OIFITS)
 
 SIMTOI has built-in support for the 
-[OIFITS format](http://www.mrao.cam.ac.uk/research/optical-interferometry/oifits/)
+[OIFITS (version 1.0) format](http://www.mrao.cam.ac.uk/research/optical-interferometry/oifits/)
 squared visibility (V2), triple amplitude (T3Amp), and triple amplitude phase (T3Phi)
 data. At the present time SIMTOI does not support high spectral dispersion observations.
 
