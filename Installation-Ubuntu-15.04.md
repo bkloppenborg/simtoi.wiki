@@ -18,6 +18,10 @@ The following software must be installed on your machine to build SIMTOI:
     sudo apt-get install opencl-headers ocl-icd-opencl-dev ocl-icd-libopencl1
     sudo apt-get install libqt4-dev liblapack-dev libblas-dev libglm-dev
 
+For the QT5 branch of SIMTOI
+
+    sudo apt-get install qt5-default
+
 ### 1.1 NVIDIA GPUs
 
 OpenCL on NVIDIA devices requires not only the NVIDIA drivers and OpenCL ICD, 
