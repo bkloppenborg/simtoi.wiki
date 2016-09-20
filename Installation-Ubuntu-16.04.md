@@ -1,11 +1,11 @@
-Ubuntu 15.04 build and installation instructions
+Ubuntu 16.04 build and installation instructions
 ========
 
 The following are the minimal installation and build instructions for
 getting liboi and SIMTOI operational on Ubuntu 15.04. These instructions
-were written on 2016-Mar-16 against
+were written on 2016-Sept 19
 
-    liboi commit b57d7df0d403fa7b1c8b7285b08195deabb18413
+    liboi commit 8bde571ac678c8c7eb713fde1d3d25f54895864e
     
 and will only be updated for future versions by request.
 
@@ -17,13 +17,6 @@ The following software must be installed on your machine to build SIMTOI:
     sudo apt-get install libglu1-mesa libglu1-mesa-dev
     sudo apt-get install opencl-headers ocl-icd-opencl-dev ocl-icd-libopencl1
     sudo apt-get install libqt4-dev liblapack-dev libblas-dev libglm-dev
-
-Please note that `CCfits` on Ubuntu 15.10 is compiled with `g++5`, thus you must
-use `g++5` to compile SIMTOI in order for linking to succeed.
-
-For the QT5 branch of SIMTOI
-
-    sudo apt-get install qt5-default
 
 If you receive an error during compilation indicating that `CL/cl.hpp` is missing,
 you can grab a copy of it 
