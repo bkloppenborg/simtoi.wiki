@@ -1,4 +1,4 @@
-Ubuntu 16.04 build and installation instructions
+Ubuntu 18.04 build and installation instructions
 ========
 
 The following are the minimal installation and build instructions for
